@@ -4,7 +4,7 @@ pipeline {
     agent any
 
     environment {
-        DOCKER_IMAGE = 'aarsham/cicd-build-predictor'   // change to <your-dockerhub-username>/cicd-build-predictor
+        DOCKER_IMAGE = 'arshamshahzad130/cicd-build-predictor'
         IMAGE_TAG    = "v1.${BUILD_NUMBER}"
     }
 

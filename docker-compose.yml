@@ -1,7 +1,7 @@
 # Runs the inference container with host folders mounted for input/output
 services:
   build-predictor:
-    image: ${DOCKER_IMAGE:-aarsham/cicd-build-predictor}:${IMAGE_TAG:-latest}
+      image: ${DOCKER_IMAGE:-arshamshahzad130/cicd-build-predictor}:${IMAGE_TAG:-latest}
     build:
       context: .
       dockerfile: Dockerfile
