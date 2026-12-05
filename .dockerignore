@@ -1,0 +1,8 @@
+.git
+.github
+data
+test
+train.py
+Jenkinsfile
+*.md
+__pycache__
