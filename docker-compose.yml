@@ -1,12 +1,12 @@
 # Runs the inference container with host folders mounted for input/output
 services:
   build-predictor:
-      image: ${DOCKER_IMAGE:-arshamshahzad130/cicd-build-predictor}:${IMAGE_TAG:-latest}
+    image: ${DOCKER_IMAGE:-arshamshahzad130/cicd-build-predictor}:${IMAGE_TAG:-latest}
     build:
       context: .
       dockerfile: Dockerfile
     container_name: cicd-build-predictor
     volumes:
-      - ./test/input:/input/data:ro   # test samples (read-only)
-      - ./test/output:/output         # predictions.csv is written here
+      - ./test/input:/input/data:ro
+      - ./test/output:/output
     restart: "no"
